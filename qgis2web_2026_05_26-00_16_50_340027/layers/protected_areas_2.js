@@ -1,0 +1,1 @@
+var json_protected_areas_2 = {"type":"FeatureCollection","name":"protected_areas_2","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}
